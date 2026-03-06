@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palco Vinho com RH | Seja Palestrante</title>
+
+    <!-- Pré-conexão para fontes do Google para melhorar a performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fontes premium da Identidade Visual: Cinzel Decorative (Títulos) e Poppins (Corpo) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Preload da Imagem Hero para LCP -->
+    <link rel="preload" href="/.netlify/images?url=/images/image5.png&w=1200&q=80" as="image">
+
+    <!-- intl-tel-input CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@24.6.0/build/css/intlTelInput.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <!-- HERO SECTION: Foco Dominante e Tipografia limpa sem imagem -->
+        <section class="hero bg-light">
+            <div class="hero-content">
+                <span class="hero-label">Chamada Oficial</span>
+                <h1 class="hero-title">Seja Protagonista no <br><span class="text-wine">Palco do Vinho</span> com RH
+                </h1>
+                <p class="hero-description">
+                    O Vinho com RH não é apenas um evento. É um ecossistema de alta influência onde as mentes mais
+                    brilhantes da gestão de pessoas se encontram para debater o futuro do mercado.
+                </p>
+                <div class="hero-actions">
+                    <a href="#aplicacao" class="btn-primary">Quero Ser Palestrante ou Painelista</a>
+                </div>
+
+                <!-- Imagem Hero Centralizada Abaixo do CTA -->
+                <div class="hero-image-bottom">
+                    <!-- Utilizando Netlify Image CDN conforme as regras -->
+                    <img src="/.netlify/images?url=/images/image5.png&w=1200&q=80" alt="Palco Vinho com RH"
+                        class="hero-bottom-img" width="1200" height="600" loading="eager" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- SEÇÃO 3: O Que Buscamos (Dark Mode Split Reveal) -->
+        <section class="what-we-seek">
+            <div class="split-container">
+                <!-- Coluna Esquerda Sticky -->
+                <div class="split-left">
+                    <h2 class="split-title">O que buscamos em nossos palestrantes?</h2>
+                    <p class="split-description">
+                        Não buscamos apenas "palestras motivacionais". Buscamos técnica, método e resultados
+                        comprovados. Estamos selecionando profissionais que dominam temas cruciais.
+                    </p>
+                </div>
+
+                <!-- Coluna Direita Tópicos -->
+                <div class="split-right">
+                    <div class="topic-item js-fade-left">
+                        <span class="topic-num">01</span>
+                        <h3 class="topic-text">Estratégia de Negócios e RH</h3>
+                    </div>
+                    <div class="topic-item js-fade-left">
+                        <span class="topic-num">02</span>
+                        <h3 class="topic-text">Cultura e Liderança de Alta Performance</h3>
+                    </div>
+                    <div class="topic-item js-fade-left">
+                        <span class="topic-num">03</span>
+                        <h3 class="topic-text">Tecnologia e Inovação em Gestão de Pessoas</h3>
+                    </div>
+                    <div class="topic-item js-fade-left">
+                        <span class="topic-num">04</span>
+                        <h3 class="topic-text">Futuro do Trabalho e Experiência do Colaborador</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: Processo de Seleção (Timeline Cinematic) -->
+        <section class="selection-process">
+            <div class="selection-header">
+                <h2 class="selection-title">Como funciona o processo de seleção?</h2>
+                <p class="selection-subtitle">Para manter o nível de excelência do evento, todas as participações no
+                    palco passam por uma curadoria rigorosa.</p>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Linha de fundo estática -->
+                <div class="timeline-line-bg"></div>
+                <!-- Linha animada de preenchimento do Scroll -->
+                <div class="timeline-line-fill" id="timeline-fill"></div>
+
+                <!-- Passo 1 -->
+                <div class="timeline-step js-scale-in">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="step-title">1. Aplicação</h3>
+                        <p class="step-description">Você preenche o formulário detalhando sua experiência e o tema que
+                            deseja abordar.</p>
+                    </div>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="timeline-step js-scale-in">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="step-title">2. Curadoria</h3>
+                        <p class="step-description">Nossa equipe analisa seu perfil, seu histórico e a relevância do seu
+                            conteúdo para a próxima edição.</p>
+                    </div>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="timeline-step js-scale-in">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="step-title">3. Entrevista</h3>
+                        <p class="step-description">Os perfis pré-selecionados passam por uma conversa de alinhamento
+                            para garantir que a entrega esteja no padrão Vinho com RH.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: Fechamento / Formulário -->
+        <section class="final-cta" id="aplicacao">
+            <div class="final-content">
+                <h2 class="final-title">Preencha a aplicação abaixo e inicie o processo</h2>
+                <p class="final-warning">
+                    <i>Atenção: As vagas para palestrantes e painelistas são extremamente limitadas por edição. O
+                        preenchimento deste formulário não garante a participação, mas inicia o seu processo de
+                        curadoria oficial.</i>
+                </p>
+
+                <div class="form-card">
+                    <form name="aplicacao-palco" method="POST" action="obrigado.html" data-netlify="true"
+                        netlify-honeypot="bot-field" data-form>
+                        <input type="hidden" name="form-name" value="aplicacao-palco">
+                        <p hidden><label>Não preencha: <input name="bot-field"></label></p>
+
+                        <div class="form-group">
+                            <label class="form-label" for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" class="form-input" required autocomplete="name">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="email">E-mail Corporativo</label>
+                            <input type="email" id="email" name="email" class="form-input" required
+                                autocomplete="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="telefone">WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" class="form-input" required
+                                autocomplete="tel">
+                        </div>
+
+                        <!-- Novos campos exigidos para qualificação superior -->
+                        <div class="form-group">
+                            <label class="form-label" for="empresa">Empresa e Cargo Atual</label>
+                            <input type="text" id="empresa" name="empresa" class="form-input" required
+                                placeholder="Ex: Diretor de RH na Empresa X">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="linkedin">Link do seu Perfil no LinkedIn</label>
+                            <input type="url" id="linkedin" name="linkedin" class="form-input" required
+                                placeholder="https://linkedin.com/in/seu-perfil">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="modalidade">Como você prefere participar?</label>
+                            <select id="modalidade" name="modalidade" class="form-input" required>
+                                <option value="" disabled selected>Selecione uma opção...</option>
+                                <option value="Palestrante Principal">Palestrante Principal (Apresentação Solo)</option>
+                                <option value="Painelista">Painelista (Debate com outros Líderes)</option>
+                                <option value="Ambos">Estou aberto a ambas modalidades</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="tema">Tema Sugerido para o Palco</label>
+                            <input type="text" id="tema" name="tema" class="form-input" required
+                                placeholder="Qual o principal case/tópico que quer trazer?">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="temas_dominio">Quais outros temas de RH você possui
+                                domínio?</label>
+                            <textarea id="temas_dominio" name="temas_dominio" class="form-input" rows="3"
+                                placeholder="Cite outras áreas da Gestão de Pessoas que você tem forte background caso a curadoria precise..."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-feedback"></div>
+                        <button type="submit" class="btn-primary btn-gold btn-submit">Enviar Aplicação</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts: Performance Preventiva com `defer` -->
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@24.6.0/build/js/intlTelInput.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
